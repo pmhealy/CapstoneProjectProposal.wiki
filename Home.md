@@ -1,6 +1,6 @@
-**Census Income – A Classification Approach**
+# **Census Income – A Classification Approach**
 
-**The problem to solve:  **
+## **The problem to solve:**
 
 Many questions posed are binary i.e. answerable by either a Yes or No, e.g. _"Will this customer default on their loan"_, _“Will this customer buy a certain product”_, _“Will this student pass their final exam”_. To answer these questions, binary classification methods are used. These are statistical methods used to separate and classify new data points.  
 
