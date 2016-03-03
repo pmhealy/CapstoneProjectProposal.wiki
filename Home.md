@@ -2,7 +2,7 @@
 
 **The problem to solve:  **
 
-Many questions posed are binary i.e. answerable by either a Yes or No, e.g. _> Will this customer default on their loan_, _“Will this customer buy a certain product”_, _“Will this student pass their final exam”_. To answer these questions, binary classification methods are used. These are statistical methods used to separate and classify new data points.  
+Many questions posed are binary i.e. answerable by either a Yes or No, e.g. _"Will this customer default on their loan"_, _“Will this customer buy a certain product”_, _“Will this student pass their final exam”_. To answer these questions, binary classification methods are used. These are statistical methods used to separate and classify new data points.  
 
 Using data extracted from the US Census, the aim of this Capstone Project is to build a classification model to answer the following research question:  
 
