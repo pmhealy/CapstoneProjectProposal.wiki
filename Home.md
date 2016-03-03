@@ -6,7 +6,7 @@ Many questions posed are binary i.e. answerable by either a Yes or No, e.g. _"Wi
 
 Using data extracted from the US Census, the aim of this Capstone Project is to build a classification model to answer the following research question:  
 
-_“Based on a respondent’s demographics, do they earn (i) less than or equal to 0k per annum, or (ii) in excess of 0k per annum”._  
+_“Based on a respondent’s demographics, do they earn (i) less than or equal to $50k per annum, or (ii) in excess of $50k per annum”._  
 
 ## **Why do this work:  **
 
@@ -25,6 +25,6 @@ The data is extracted from the 1994 US Census & is provided courtesy of the UCI 
 
 ## **The Deliverables**  
 
-1. R-Code used in the project (documented on GitHub).
-1. A final paper explaining the problem, approach and findings.
-1. A slide deck for the project or a blog post for Springboard’s technical blog.
+* R-Code used in the project (documented on GitHub).
+* A final paper explaining the problem, approach and findings.
+* A slide deck for the project or a blog post for Springboard’s technical blog.
