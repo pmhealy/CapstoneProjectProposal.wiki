@@ -6,8 +6,9 @@ Many questions posed are binary i.e. answerable by either a Yes or No, e.g. _"Wi
 
 Using data extracted from the US Census, the aim of this Capstone Project is to build a classification model to answer the following research question:  
 
-_“Based on a respondent’s demographics, do they earn (i) less than or equal to 0k per annum, or (ii) in excess of 0k per annum”._
-Why do this work:
+_“Based on a respondent’s demographics, do they earn (i) less than or equal to 0k per annum, or (ii) in excess of 0k per annum”._  
+
+**## Why do this work:**
 As outlined in the previous section, this is a highly transferable predictive modelling approach, which can be applied in diverse fields ranging from (i) Financial: Credit Risk to (ii) Marketing: Customer Relationship Management (CRM) to (iii) Medical: Patient Outcome to name a few.
 Data Source:
 The data is extracted from the 1994 US Census & is provided courtesy of the UCI repository: https://archive.ics.uci.edu/ml/datasets/Census+Income
