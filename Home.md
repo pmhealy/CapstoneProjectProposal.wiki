@@ -1,4 +1,4 @@
-**Census Income – A Classification Approach  **
+**Census Income – A Classification Approach**
 
 **The problem to solve:  **
 
