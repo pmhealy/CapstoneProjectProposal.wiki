@@ -10,7 +10,7 @@ _“Based on a respondent’s demographics, do they earn (i) less than or equal 
 
 ## **Why do this work:**
 
-As outlined in the previous section, this is a highly transferable predictive modelling approach, which can be applied in diverse fields ranging from (i) **Financial:** Credit Risk to (ii) **Marketing:** Customer Relationship Management (CRM) to (iii) **Medical:** Patient Outcome to name a few.  
+As outlined in the previous section, this is a highly transferable predictive modelling approach, which can be applied in diverse fields ranging from (i) **Financial:** Credit Risk to (ii) **Marketing:** Customer Relationship Management (CRM) to (iii) **Medical:** Patient Outcome, to name but a few.  
 
 ## **Data Source:**  
 
