@@ -20,7 +20,7 @@ The data is extracted from the 1994 US Census & is provided courtesy of the UCI 
 1. Data wrangling tools will be used to manipulate the raw data into a useable format.
 1. In preparation for our modelling approach, the data will be randomly sampled into two groups: training & test data (70% and 30% respectively).
 1. Support Vector Machine (SVM), which is comprised of a set of supervised learning methods will be implemented, which will learn from the data and classify the data. 
-1. Implement K-folds cross validation to determine parameters of our classification model.
+1. Implement K-folds cross-validation as a model validation technique
 1. While the SVM model will be built using the train data, the quality of the resulting model will be evaluated using the test data.  
 
 ## **The Deliverables**  
